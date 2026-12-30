@@ -20,6 +20,9 @@
 [submodule "bbssr"]
 	path = bbssr
 	url = https://github.com/gosukehommaex/bbssr
+[submodule "blindssd"]
+	path = blindssd
+	url = https://github.com/gosukehommaex/blindssd
 [submodule "simFastBOIN"]
 	path = simFastBOIN
 	url = https://github.com/gosukehommaex/simfastboin
